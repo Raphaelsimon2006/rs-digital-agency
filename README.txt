@@ -1,0 +1,1 @@
+RS Digital — ouvrir index.html dans un navigateur ou Live Server. Le formulaire utilise mailto et nécessite une messagerie configurée. Adresse à remplacer dans index.html et script.js. Compléter les mentions légales et vérifier les tarifs avant publication. Le site ne transmet pas automatiquement les messages.
